@@ -1,6 +1,6 @@
 [project]
 name = "iflow-mcp_ozanunal0-viper"
-version = "1.0.0"
+version = "1.0.1"
 description = "VIPER - Vulnerability Intelligence, Prioritization, and Exploitation Reporter MCP Server"
 readme = "README.md"
 requires-python = ">=3.9"
@@ -30,7 +30,7 @@ dependencies = [
 ]
 
 [project.scripts]
-viper-mcp = "src.mcp_server:main"
+viper-mcp = "iflow_mcp_ozanunal0_viper.entry_point:main"
 
 [build-system]
 requires = ["setuptools>=61.0", "wheel"]
