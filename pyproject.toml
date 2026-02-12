@@ -1,3 +1,41 @@
+[project]
+name = "iflow-mcp_ozanunal0-viper"
+version = "1.0.0"
+description = "VIPER - Vulnerability Intelligence, Prioritization, and Exploitation Reporter MCP Server"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+    {name = "ozanunal0"}
+]
+dependencies = [
+    "requests>=2.31.0",
+    "python-dotenv>=1.0.0",
+    "google-generativeai>=0.3.1",
+    "tenacity>=8.2.0",
+    "streamlit>=1.30.0",
+    "pandas>=2.0.0",
+    "numpy>=1.24.0",
+    "plotly>=5.15.0",
+    "pyarrow>=14.0.0",
+    "watchdog>=3.0.0",
+    "altair>=5.0.0",
+    "aiohttp>=3.8.5",
+    "jsonschema>=4.17.3",
+    "sqlalchemy>=2.0.0",
+    "fpdf>=1.7.2",
+    "pillow>=9.0.0",
+    "pyyaml>=6.0",
+    "exa-py>=1.14.0",
+    "openai>=1.40.0",
+]
+
+[project.scripts]
+viper-mcp = "src.mcp_server:main"
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
 [tool.black]
 line-length = 100
 target-version = ['py39']

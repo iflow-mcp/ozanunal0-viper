@@ -1,0 +1,6 @@
+LLM_PROVIDER=gemini
+GEMINI_API_KEY=test_key_for_testing
+GEMINI_MODEL_NAME=gemini-2.5-flash
+DB_FILE_NAME=/tmp/viper_test.db
+LOG_FILE_NAME=/tmp/viper_test.log
+EXA_API_KEY=test_exa_key
